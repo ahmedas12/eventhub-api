@@ -1,0 +1,13 @@
+deployment_screenshots_instructions.txt
+
+This file is a placeholder for the PDF screenshots required by the assignment.
+Please replace this with a PDF containing:
+- Screenshot of successful POST /api/events using Postman (show request + response)
+- Screenshot of GET /api/events showing the newly created event
+- Screenshot of your Render dashboard showing the successful deployment
+- The live API URL displayed in the Render dashboard
+
+How to create a PDF with screenshots:
+1. Take screenshots on your machine.
+2. Use any image-to-PDF tool or create a document (e.g., Word/Google Docs) and export to PDF.
+3. Name the file `deployment_screenshots.pdf` and place it alongside the other files before zipping for submission.
